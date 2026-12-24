@@ -4,7 +4,7 @@ plugins{
 
 // Version de Mindustry contre laquelle on compile (tag de release GitHub).
 // Le jeu installé doit être >= minGameVersion déclaré dans mod.hjson.
-val mindustryVersion = "v160.5"
+val mindustryVersion = "v160.8"
 val modsDir = File(System.getProperty("user.home"), "Library/Application Support/Mindustry/mods")
 
 group = "minclaude"
